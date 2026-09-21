@@ -1,0 +1,637 @@
+/********** Template CSS **********/
+:root {
+    --primary: #263471;
+    --secondary: #0B2154;
+    --light: #F2F2F2;
+    --dark: #111111;
+}
+
+.fw-medium {
+    font-weight: 600 !important;
+}
+
+.back-to-top {
+    position: fixed;
+    display: none;
+    right: 45px;
+    bottom: 45px;
+    z-index: 99;
+}
+
+
+/*** Spinner ***/
+#spinner {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .5s ease-out, visibility 0s linear .5s;
+    z-index: 99999;
+}
+
+#spinner.show {
+    transition: opacity .5s ease-out, visibility 0s linear 0s;
+    visibility: visible;
+    opacity: 1;
+}
+
+/*** Equipment preloader (replaces the bootstrap spinner) ***/
+.equipment-preloader {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 0 30px rgba(38, 52, 113, .15);
+}
+
+.equipment-preloader::before {
+    content: "";
+    position: absolute;
+    inset: -6px;
+    border-radius: 50%;
+    border: 3px dashed var(--primary);
+    animation: preloader-spin 1.4s linear infinite;
+}
+
+.equipment-preloader .preloader-ring {
+    position: absolute;
+    inset: 8px;
+    border-radius: 50%;
+    border: 3px solid #E8EBF7;
+}
+
+.equipment-preloader .preloader-ring img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--primary);
+    animation: preloader-bounce 1s ease-in-out infinite;
+}
+
+@keyframes preloader-spin {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes preloader-bounce {
+    0%, 40%, 100% { transform: translateY(0); }
+    20% { transform: translateY(-16px); }
+}
+
+
+/*** Button ***/
+.btn {
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: .5s;
+}
+
+.btn.btn-primary,
+.btn.btn-secondary {
+    color: #FFFFFF;
+}
+
+.btn-square {
+    width: 38px;
+    height: 38px;
+}
+
+.btn-sm-square {
+    width: 32px;
+    height: 32px;
+}
+
+.btn-lg-square {
+    width: 48px;
+    height: 48px;
+}
+
+.btn-square,
+.btn-sm-square,
+.btn-lg-square {
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: normal;
+    border-radius: 2px;
+}
+
+
+/*** Navbar ***/
+.navbar .dropdown-toggle::after {
+    border: none;
+    content: "\f107";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    margin-right: 30px;
+    padding: 25px 0;
+    color: #FFFFFF;
+    font-size: 15px;
+    text-transform: uppercase;
+    outline: none;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link.active {
+    color: var(--primary);
+}
+
+@media (max-width: 991.98px) {
+    .navbar-light .navbar-nav .nav-link  {
+        margin-right: 0;
+        padding: 10px 0;
+    }
+
+    .navbar-light .navbar-nav {
+        border-top: 1px solid #EEEEEE;
+    }
+}
+
+.navbar-light .navbar-brand,
+.navbar-light a.btn {
+    height: 75px;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color: var(--dark);
+    font-weight: 500;
+}
+
+.navbar-light.sticky-top {
+    top: -100px;
+    transition: .5s;
+}
+
+@media (min-width: 992px) {
+    .navbar .nav-item .dropdown-menu {
+        display: block;
+        border: none;
+        margin-top: 0;
+        top: 150%;
+        opacity: 0;
+        visibility: hidden;
+        transition: .5s;
+    }
+
+    .navbar .nav-item:hover .dropdown-menu {
+        top: 100%;
+        visibility: visible;
+        transition: .5s;
+        opacity: 1;
+    }
+}
+
+
+/*** Header ***/
+.carousel-caption {
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, .7);
+    z-index: 1;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 10%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 3rem;
+    height: 3rem;
+}
+
+@media (max-width: 768px) {
+    #header-carousel .carousel-item {
+        position: relative;
+        min-height: 450px;
+    }
+    
+    #header-carousel .carousel-item img {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.page-header {
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.page-header-inner {
+    background: rgba(0, 0, 0, .7);
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    color: var(--light);
+}
+
+
+/*** Facts ***/
+.fact {
+    background: linear-gradient(rgba(11, 33, 84, .9), rgba(38, 52, 113, .9)), url(../img/eq-loader.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+/*** Service ***/
+.service .nav .nav-link {
+    background: var(--light);
+    transition: .5s;
+}
+
+.service .nav .nav-link.active {
+    background: var(--primary);
+}
+
+.service .nav .nav-link.active h4 {
+    color: #FFFFFF !important;
+}
+
+
+/*** Booking ***/
+.booking {
+    background: linear-gradient(rgba(0, 0, 0, .7), rgba(0, 0, 0, .7)), url(../img/eq-excavator.jpg) center center no-repeat;
+    background-size: cover;
+}
+
+.bootstrap-datetimepicker-widget.bottom {
+    top: auto !important;
+}
+
+.bootstrap-datetimepicker-widget .table * {
+    border-bottom-width: 0px;
+}
+
+.bootstrap-datetimepicker-widget .table th {
+    font-weight: 500;
+}
+
+.bootstrap-datetimepicker-widget.dropdown-menu {
+    padding: 10px;
+    border-radius: 2px;
+}
+
+.bootstrap-datetimepicker-widget table td.active,
+.bootstrap-datetimepicker-widget table td.active:hover {
+    background: var(--primary);
+}
+
+.bootstrap-datetimepicker-widget table td.today::before {
+    border-bottom-color: var(--primary);
+}
+
+
+/*** Team ***/
+.team-item .team-overlay {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary);
+    transform: scale(0);
+    transition: .5s;
+}
+
+.team-item:hover .team-overlay {
+    transform: scale(1);
+}
+
+.team-item .team-overlay .btn {
+    color: var(--primary);
+    background: #FFFFFF;
+}
+
+.team-item .team-overlay .btn:hover {
+    color: #FFFFFF;
+    background: var(--secondary)
+}
+
+
+/*** Testimonial ***/
+.testimonial-carousel .owl-item .testimonial-text,
+.testimonial-carousel .owl-item.center .testimonial-text * {
+    transition: .5s;
+}
+
+.testimonial-carousel .owl-item.center .testimonial-text {
+    background: var(--primary) !important;
+}
+
+.testimonial-carousel .owl-item.center .testimonial-text * {
+    color: #FFFFFF !important;
+}
+
+.testimonial-carousel .owl-dots {
+    margin-top: 24px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.testimonial-carousel .owl-dot {
+    position: relative;
+    display: inline-block;
+    margin: 0 5px;
+    width: 15px;
+    height: 15px;
+    border: 1px solid #CCCCCC;
+    transition: .5s;
+}
+
+.testimonial-carousel .owl-dot.active {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+/*** Testimonial Safety Fallback ***/
+/* Global FKA: real-testimonial guarantee. owl carousel keeps .owl-carousel
+   content hidden (display:none) until owl.js fully initialises. If the
+   carousel JS is slow, blocked or failed at the moment of page open, the
+   whole section stays invisble in BOTH languages. This rule force-reveals
+   the items while the carousel is NOT yet loaded (.owl-loaded absent), so
+   the testimonials are ALWAYS readable; once owl loads, this rule stops
+   applying and the normal carousel layout takes over. */
+.owl-carousel.testimonial-carousel:not(.owl-loaded) {
+    display: block !important;
+    visibility: visible !important;
+}
+
+.owl-carousel.testimonial-carousel:not(.owl-loaded) .testimonial-item {
+    display: block !important;
+    visibility: visible !important;
+    margin-bottom: 2rem;
+}
+
+
+/*** Footer ***/
+.footer {
+    background: linear-gradient(rgba(11, 33, 84, .92), rgba(38, 52, 113, .9)), url(../img/eq-excavator.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.footer .btn.btn-social {
+    margin-right: 5px;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--light);
+    border: 1px solid #FFFFFF;
+    border-radius: 35px;
+    transition: .3s;
+}
+
+.footer .btn.btn-social:hover {
+    color: var(--primary);
+}
+
+.footer .btn.btn-link {
+    display: block;
+    margin-bottom: 5px;
+    padding: 0;
+    text-align: left;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: normal;
+    text-transform: capitalize;
+    transition: .3s;
+}
+
+.footer .btn.btn-link::before {
+    position: relative;
+    content: "\f105";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    margin-right: 10px;
+}
+
+.footer .btn.btn-link:hover {
+    letter-spacing: 1px;
+    box-shadow: none;
+}
+
+.footer .copyright {
+    padding: 25px 0;
+    font-size: 15px;
+    border-top: 1px solid rgba(256, 256, 256, .1);
+}
+
+.footer .copyright a {
+    color: var(--light);
+}
+
+.footer .footer-menu a {
+    margin-right: 15px;
+    padding-right: 15px;
+    border-right: 1px solid rgba(255, 255, 255, .3);
+}
+
+.footer .footer-menu a:last-child {
+    margin-right: 0;
+    padding-right: 0;
+    border-right: none;
+}
+
+
+/*** Brand Logos ***/
+.brand-logo-card {
+    background: #fff;
+    border: 1px solid rgba(38, 52, 113, .08);
+    border-radius: 8px;
+    box-shadow: 0 .5rem 1rem rgba(11, 33, 84, .08);
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    transition: .3s;
+}
+
+.brand-logo-card img {
+    width: 100%;
+    max-width: 170px;
+    height: auto;
+    display: block;
+}
+
+.brand-logo-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 1rem 1.5rem rgba(11, 33, 84, .15);
+}
+
+.brand-logo-card-alt {
+    background: var(--primary);
+    color: #fff;
+    text-align: center;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*** Brand Typography Cards ***/
+.brand-type-card {
+    background: #fff;
+    border: 1px solid rgba(38, 52, 113, .08);
+    border-radius: 8px;
+    box-shadow: 0 .5rem 1rem rgba(11, 33, 84, .08);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.35rem .75rem;
+    transition: .3s;
+    text-align: center;
+}
+
+.brand-type-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 1rem 1.5rem rgba(11, 33, 84, .15);
+    border-color: rgba(38, 52, 113, .22);
+}
+
+.brand-type-card .btc-name {
+    font-weight: 800;
+    font-size: 1.02rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #14213d;
+    line-height: 1.2;
+    white-space: nowrap;
+    width: 80%;
+}
+
+.brand-type-card .btc-name-sm {
+    font-size: .88rem;
+    letter-spacing: 1.5px;
+}
+
+.brand-type-card .btc-sub {
+    display: block;
+    font-size: .72rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #6c757d;
+    margin-top: .35rem;
+    line-height: 1.4;
+}
+
+.brand-type-card .btc-accent {
+    width: 32px;
+    height: 3px;
+    border-radius: 3px;
+    margin-bottom: .6rem;
+}
+/*** Page header breadcrumb Home link - white on dark banner ***/
+.page-header .breadcrumb-item a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+.page-header .breadcrumb-item a:hover {
+    color: var(--primary);
+}
+
+/*** Language toggle button - remove focus/click ring ***/
+.lang-toggle:focus,
+.lang-toggle:active,
+.lang-toggle:focus-visible {
+    box-shadow: none !important;
+    outline: none;
+}
+
+/*** Language toggle label - keep Arabic (Cairo) font consistent in EN mode ***/
+.lang-toggle [data-lang-label] {
+    font-family: "Cairo", "Tahoma", "Segoe UI", sans-serif !important;
+    font-weight: 600;
+}
+
+
+/* ========== WhatsApp Floating Button ========== */
+.whatsapp-float {
+    position: fixed;
+    left: 30px;
+    bottom: 30px;
+    z-index: 9998;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #25D366;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    text-decoration: none;
+    box-shadow: 0 4px 14px rgba(37, 211, 102, .45);
+    transition: transform .2s ease, box-shadow .2s ease, color .2s ease;
+}
+.whatsapp-float:hover,
+.whatsapp-float:focus {
+    color: #fff;
+    transform: scale(1.08);
+    box-shadow: 0 6px 20px rgba(37, 211, 102, .6);
+}
+.whatsapp-float::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: rgba(37, 211, 102, .35);
+    z-index: -1;
+    animation: whatsapp-pulse 2s ease-out infinite;
+}
+@keyframes whatsapp-pulse {
+    0% { transform: scale(1); opacity: .9; }
+    100% { transform: scale(1.6); opacity: 0; }
+}
+.whatsapp-float .whatsapp-float-label {
+    position: absolute;
+    top: 50%;
+    left: 72px;
+    transform: translateY(-50%);
+    background: #25D366;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: "Cairo", "Tahoma", "Segoe UI", sans-serif;
+    padding: 6px 14px;
+    border-radius: 10px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .25s ease;
+}
+.whatsapp-float:hover .whatsapp-float-label {
+    opacity: 1;
+}
+@media (max-width: 575px) {
+    .whatsapp-float {
+        width: 50px;
+        height: 50px;
+        font-size: 26px;
+        left: 18px;
+        bottom: 18px;
+    }
+    .whatsapp-float-label {
+        display: none;
+    }
+}
