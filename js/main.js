@@ -3,17 +3,18 @@
 
     // Spinner
     var spinner = function () {
-        setTimeout(function () {
-            if ($('#spinner').length > 0) {
-                $('#spinner').removeClass('show');
-            }
-        }, 1200);
+        var hide = function () {
+            $('#spinner').removeClass('show');
+        };
+        // Hide shortly after the page has loaded (with a safety fallback)
+        $(window).on('load', function () { setTimeout(hide, 300); });
+        setTimeout(hide, 4000);
     };
     spinner();
     
     
     // Initiate the wowjs
-    new WOW().init();
+    if (typeof WOW !== 'undefined') { new WOW().init(); }
 
 
     // Sticky Navbar
@@ -69,22 +70,23 @@
 
 
     // Facts counter
-    $('[data-toggle="counter-up"]').counterUp({
+    if ($.fn.counterUp) {
+        $('[data-toggle="counter-up"]').counterUp({
         delay: 10,
         time: 2000
     });
+    }
 
 
     // Date and time picker
-    $('.date').datetimepicker({
-        format: 'L'
-    });
-    $('.time').datetimepicker({
-        format: 'LT'
-    });
+    if ($.fn.datetimepicker) {
+        $('.date').datetimepicker({ format: 'L' });
+        $('.time').datetimepicker({ format: 'LT' });
+    }
 
 
     // Testimonials carousel
+    if ($.fn.owlCarousel) {
     $(".testimonial-carousel").owlCarousel({
         autoplay: true,
         smartSpeed: 1000,
@@ -105,6 +107,7 @@
             }
         }
     });
+    }
     
 })(jQuery);
 
