@@ -639,7 +639,7 @@
 .brand-type-card .btc-name { width: 100%; display: flex; align-items: center; justify-content: center; height: 56px; }
 .brand-type-card .btc-name img { width: auto; max-width: 85%; max-height: 100%; height: auto; object-fit: contain; }
 .brand-type-card .btc-name img[src*="hyster"] { max-height: 56px; }
-.brand-type-card .btc-name img[src*="grove"] { max-height: 56px; }
+.brand-type-card .btc-name img[src*="grove"] { width: 150px; max-height: 56px; }
 .brand-type-card .btc-name img[src*="tcm"] { max-height: 36px; }
 .brand-type-card .btc-name img[src*="linkbelt"] { max-height: 52px; }
 .brand-type-card .btc-name img[src*="jcb"] { max-height: 44px; }
