@@ -29,52 +29,209 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        "name": "Global",
-        "alternateName": "Global FKA",
-        "description": "Global شركة متخصصة في توريد قطع الغيار الأصلية للمعدات الثقيلة مع خدمات الفحص والصيانة والإصلاح - Genuine spare parts supply, maintenance and repair for heavy equipment.",
-        "url": "https://www.global-fka.com/",
-        "image": "https://www.global-fka.com/img/logo.png",
-        "logo": "https://www.global-fka.com/img/logo.png",
-        "telephone": "+201225244453",
-        "email": "info@global-fka.com",
-        "priceRange": "$$",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1 Mohamed Adly Kafafi St. - Saint Fatima Square - Heliopolis",
-            "addressLocality": "Cairo",
-            "addressCountry": "EG"
-        },
-        "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
-            "opens": "08:00",
-            "closes": "18:00"
-        },
-        "areaServed": "Egypt",
-        "knowsAbout": ["Heavy Equipment Maintenance", "Repair", "Spare Parts", "Cranes", "Forklifts", "Excavators", "Loaders", "Rollers"]
+        "@graph": [
+            {
+                "@type": [
+                    "LocalBusiness",
+                    "Organization"
+                ],
+                "@id": "https://www.global-fka.com/#business",
+                "name": "Global",
+                "alternateName": [
+                    "Global FKA",
+                    "جلوبال",
+                    "جلوبال لصيانة المعدات الثقيلة"
+                ],
+                "description": "جلوبال: توريد قطع الغيار الأصلية للمعدات الثقيلة في مصر مع خدمات الفحص والصيانة والإصلاح لكل الماركات.",
+                "url": "https://www.global-fka.com/",
+                "logo": {
+                    "@id": "https://www.global-fka.com/#logo"
+                },
+                "image": [
+                    "https://www.global-fka.com/img/og-cover.jpg",
+                    "https://www.global-fka.com/img/logo.png"
+                ],
+                "telephone": "+201225244453",
+                "email": "info@global-fka.com",
+                "priceRange": "$$",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "1 Mohamed Adly Kafafi St. - Saint Fatima Square - Heliopolis",
+                    "addressLocality": "Cairo",
+                    "addressRegion": "Cairo Governorate",
+                    "addressCountry": "EG"
+                },
+                "openingHoursSpecification": {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": [
+                        "Sunday",
+                        "Monday",
+                        "Tuesday",
+                        "Wednesday",
+                        "Thursday"
+                    ],
+                    "opens": "08:00",
+                    "closes": "18:00"
+                },
+                "areaServed": {
+                    "@type": "Country",
+                    "name": "Egypt"
+                },
+                "contactPoint": [
+                    {
+                        "@type": "ContactPoint",
+                        "telephone": "+201225244453",
+                        "email": "info@global-fka.com",
+                        "contactType": "customer service",
+                        "areaServed": "EG",
+                        "availableLanguage": [
+                            "ar",
+                            "en"
+                        ]
+                    },
+                    {
+                        "@type": "ContactPoint",
+                        "telephone": "+201225244453",
+                        "email": "s.psales@global-fka.com",
+                        "contactType": "sales",
+                        "areaServed": "EG",
+                        "availableLanguage": [
+                            "ar",
+                            "en"
+                        ]
+                    }
+                ],
+                "knowsAbout": [
+                    "Heavy Equipment Maintenance",
+                    "Repair",
+                    "Spare Parts",
+                    "Cranes",
+                    "Forklifts",
+                    "Excavators",
+                    "Loaders",
+                    "Rollers"
+                ],
+                "brand": [
+                    {
+                        "@type": "Brand",
+                        "name": "GROVE"
+                    },
+                    {
+                        "@type": "Brand",
+                        "name": "Link-Belt"
+                    },
+                    {
+                        "@type": "Brand",
+                        "name": "HYSTER"
+                    },
+                    {
+                        "@type": "Brand",
+                        "name": "TCM"
+                    },
+                    {
+                        "@type": "Brand",
+                        "name": "JCB"
+                    }
+                ],
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "خدمات جلوبال",
+                    "itemListElement": [
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "توريد قطع الغيار",
+                                "provider": {
+                                    "@id": "https://www.global-fka.com/#business"
+                                },
+                                "areaServed": "EG"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "الفحص والتشخيص",
+                                "provider": {
+                                    "@id": "https://www.global-fka.com/#business"
+                                },
+                                "areaServed": "EG"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "الصيانة الوقائية",
+                                "provider": {
+                                    "@id": "https://www.global-fka.com/#business"
+                                },
+                                "areaServed": "EG"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "الإصلاح والعمرات",
+                                "provider": {
+                                    "@id": "https://www.global-fka.com/#business"
+                                },
+                                "areaServed": "EG"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "الأنظمة الهيدروليكية",
+                                "provider": {
+                                    "@id": "https://www.global-fka.com/#business"
+                                },
+                                "areaServed": "EG"
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "أعمال اللحام والهياكل",
+                                "provider": {
+                                    "@id": "https://www.global-fka.com/#business"
+                                },
+                                "areaServed": "EG"
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "@type": "ImageObject",
+                "@id": "https://www.global-fka.com/#logo",
+                "url": "https://www.global-fka.com/img/logo.png",
+                "width": 410,
+                "height": 134
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://www.global-fka.com/#website",
+                "url": "https://www.global-fka.com/",
+                "name": "Global",
+                "inLanguage": [
+                    "ar",
+                    "en"
+                ],
+                "publisher": {
+                    "@id": "https://www.global-fka.com/#business"
+                }
+            }
+        ]
     }
     </script>
 
     <!-- Favicon -->
     <!-- Structured Data (Organization) -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Global - جلوبال لصيانة المعدات الثقيلة",
-        "alternateName": "جلوبال",
-        "url": "https://www.global-fka.com/",
-        "logo": "https://www.global-fka.com/img/logo.png",
-        "contactPoint": {
-            "@type": "ContactPoint",
-            "telephone": "+201225244453",
-            "contactType": "customer service",
-            "areaServed": "EG",
-            "availableLanguage": ["ar", "en"]
-        }
-    }
-    </script>
 
     <!-- Favicon -->
     <link href="img/favicon.png" rel="icon">
