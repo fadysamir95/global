@@ -1,12 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     <url>
         <loc>https://www.global-fka.com/</loc>
         <lastmod>2026-12-18</lastmod>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/hero-1.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/hero-2.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/about-1.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/svc-inspection.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/svc-engine.jpg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/svc-repair.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/svc-parts.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/eq-loader.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/eq-excavator.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/eq-crane.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/eq-forklift.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/eq-truck.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/eq-roller.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/og-cover.jpg</image:loc>
+        </image:image>
     </url>
     <url>
         <loc>https://www.global-fka.com/about.html</loc>
         <lastmod>2026-12-18</lastmod>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/about-2.webp</image:loc>
+        </image:image>
     </url>
     <url>
         <loc>https://www.global-fka.com/booking.html</loc>
@@ -19,6 +64,24 @@
     <url>
         <loc>https://www.global-fka.com/equipment.html</loc>
         <lastmod>2026-12-18</lastmod>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/eq-loader.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/eq-excavator.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/eq-crane.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/eq-forklift.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/eq-truck.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/eq-roller.webp</image:loc>
+        </image:image>
     </url>
     <url>
         <loc>https://www.global-fka.com/parts.html</loc>
@@ -27,6 +90,24 @@
     <url>
         <loc>https://www.global-fka.com/service.html</loc>
         <lastmod>2026-12-18</lastmod>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/svc-inspection.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/svc-engine.jpg</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/svc-repair.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/svc-hydraulic.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/svc-parts.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.global-fka.com/img/svc-welding.webp</image:loc>
+        </image:image>
     </url>
     <url>
         <loc>https://www.global-fka.com/testimonial.html</loc>
