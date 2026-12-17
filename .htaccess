@@ -23,6 +23,7 @@ RedirectMatch 404 ^/scss/
 # ---- MIME types ------------------------------------------------------
 <IfModule mod_mime.c>
     AddType image/webp .webp
+    AddType application/manifest+json .webmanifest
     AddType image/svg+xml .svg .svgz
     AddType application/javascript .js
 </IfModule>

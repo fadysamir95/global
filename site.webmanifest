@@ -1,0 +1,14 @@
+{
+    "name": "Global - جلوبال لصيانة المعدات الثقيلة",
+    "short_name": "Global",
+    "description": "توريد قطع غيار أصلية وصيانة المعدات الثقيلة في مصر",
+    "lang": "ar",
+    "dir": "rtl",
+    "start_url": "/",
+    "display": "browser",
+    "background_color": "#ffffff",
+    "theme_color": "#263471",
+    "icons": [
+        { "src": "img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+    ]
+}
