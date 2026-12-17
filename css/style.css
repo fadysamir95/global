@@ -646,3 +646,29 @@
 
 /* Keep aspect ratio when width/height attributes are present (prevents layout shift) */
 img[width][height] { height: auto; }
+
+/*** Accessibility ***/
+.skip-link {
+    position: absolute;
+    top: -60px;
+    inset-inline-start: 8px;
+    z-index: 100000;
+    background: var(--primary);
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 0 0 6px 6px;
+    transition: top .2s;
+}
+.skip-link:focus { top: 0; color: #fff; }
+
+:focus-visible { outline: 3px solid #F2A900; outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+    .wow { visibility: visible !important; }
+}

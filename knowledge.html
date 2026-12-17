@@ -104,13 +104,14 @@
     <link href="css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Template Stylesheet -->
-    <link href="css/style.css?v=20261218" rel="stylesheet">
+    <link href="css/style.css?v=20261219" rel="stylesheet">
 
     <!-- RTL (Arabic) Stylesheet -->
     <link href="css/rtl.css" rel="stylesheet">
 </head>
 
 <body>
+    <a class="skip-link" href="#main" data-en="Skip to main content" data-ar="انتقل إلى المحتوى الرئيسي">انتقل إلى المحتوى الرئيسي</a>
     <!-- Spinner Start -->
     <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
         <div class="equipment-preloader" dir="ltr">
@@ -156,7 +157,7 @@
         <a href="index.html" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
             <img width="138" height="45" src="img/logo.png" alt="Global Logo" style="height: 45px;" onerror="this.style.display='none'">
         </a>
-        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -179,6 +180,8 @@
         </div>
     </nav>
     <!-- Navbar End -->
+
+    <main id="main">
 
 
     <!-- Page Header Start -->
@@ -280,6 +283,7 @@
     </div>
     <!-- Knowledge Body End -->
 
+    </main>
 <!-- Footer Start -->
     <div class="container-fluid bg-dark text-light footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">
         <div class="container py-5">
@@ -358,7 +362,7 @@
 
 
     <!-- Back to Top -->
-    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
 
 
     <!-- JavaScript Libraries -->
